@@ -1,0 +1,45 @@
+# Meu Projeto
+
+Este é um projeto de exemplo criado para demonstrar a estrutura básica de um arquivo README.
+
+## Funcionalidades
+
+- Exemplo de documentação
+- Fácil de entender
+- Estrutura simples
+
+## Como usar
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/meu-projeto.git
+   ```
+
+2. Entre na pasta do projeto:
+   ```bash
+   cd meu-projeto
+   ```
+
+3. Execute o projeto conforme a linguagem utilizada.
+
+## Estrutura
+
+```
+meu-projeto/
+├── README.md
+└── main.py
+```
+
+## Exemplo de código
+
+```python
+def main():
+    print("Olá, mundo!")
+
+if __name__ == "__main__":
+    main()
+```
+
+## Licença
+
+Este projeto é disponibilizado para fins de estudo.
